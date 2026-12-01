@@ -1,0 +1,24 @@
+spring:
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/tracebox}
+    username: ${DB_USERNAME:tracebox}
+    password: ${DB_PASSWORD:tracebox}
+  jpa:
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+
+server:
+  error:
+    include-message: always      # easier debugging locally
+
+logging:
+  level:
+    root: INFO
+    com.tracebox: DEBUG
+    org.springframework.security: DEBUG
+
+springdoc:
+  swagger-ui:
+    enabled: true
